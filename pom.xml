@@ -6,13 +6,13 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
     <groupId>org.joinfaces</groupId>
     <artifactId>joinfaces-example</artifactId>
-    <version>6.1.x</version>
+    <version>6.2.x</version>
     <packaging>jar</packaging>
 
     <name>JoinFaces Example</name>
@@ -20,7 +20,7 @@
 
     <properties>
         <!-- compile library versions -->
-        <joinfaces.version>6.1.2</joinfaces.version>
+        <joinfaces.version>6.2.0</joinfaces.version>
         <maven-model.version>3.10.2</maven-model.version>
 
         <!-- test library versions -->
