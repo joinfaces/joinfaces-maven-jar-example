@@ -1,7 +1,7 @@
 JoinFaces Example
 =====
 [![Build Status](https://github.com/joinfaces/joinfaces-maven-jar-example/actions/workflows/maven.yml/badge.svg)](https://github.com/joinfaces/joinfaces-maven-jar-example/actions)
-[![Codecov](https://codecov.io/gh/joinfaces/joinfaces-maven-jar-example/branch/6.1.x/graph/badge.svg)](https://codecov.io/gh/joinfaces/joinfaces-maven-jar-example)
+[![Codecov](https://codecov.io/gh/joinfaces/joinfaces-maven-jar-example/branch/6.2.x/graph/badge.svg)](https://codecov.io/gh/joinfaces/joinfaces-maven-jar-example)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=joinfaces_joinfaces-maven-jar-example&metric=bugs)](https://sonarcloud.io/dashboard?id=joinfaces_joinfaces-maven-jar-example)
 [![License](http://img.shields.io/:license-apache-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0.html)
 
@@ -36,7 +36,7 @@ mvn clean install
 
 3- Run
 ```Shell
-java -jar target/joinfaces-example-6.1.x.jar
+java -jar target/joinfaces-example-6.2.x.jar
 ```
 
 4- Access starter page at **http://localhost:8080/** This page can help you to choose the JoinFaces Starter that fits your needs. You may log in with credentials
@@ -56,7 +56,7 @@ Includes joinfaces starter dependency. All other jsf dependencies are included t
 
 ```xml
 <properties>
-   <joinfaces.version>6.1.0</joinfaces.version>
+   <joinfaces.version>6.2.0</joinfaces.version>
 </properties>
 
 <dependencyManagement>
